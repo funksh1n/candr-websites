@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>C&amp;R</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="d511cdc8-1f65-4696-a750-041d0c32f260" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1B6FEB;outline-offset:2px}
+</style>
+</helmet>
+<div style="background:#F2F4F7;color:#0F1B2D;font-family:Inter,system-ui,sans-serif;line-height:1.5">
+
+<!-- NAV -->
+<header style="max-width:1200px;margin:0 auto;padding:24px clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:22px;letter-spacing:-0.01em">
+<span style="display:block;width:30px;height:20px;border-radius:2px 2px 8px 8px;background:repeating-linear-gradient(90deg,#C8381D 0 6px,#FFFFFF 6px 12px);border:1px solid #C8381D"></span>
+<span>C&amp;R</span>
+</a>
+<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:15px;font-weight:500">
+<a href="#work" style="text-decoration:none;padding:8px 0">Examples</a>
+<a href="#pricing" style="text-decoration:none;padding:8px 0">Pricing</a>
+<a href="#process" style="text-decoration:none;padding:8px 0">How it works</a>
+<a href="#faq" style="text-decoration:none;padding:8px 0">Questions</a>
+<a href="#contact" style="text-decoration:none;padding:12px 20px;border-radius:8px;background:#0F1B2D;color:#FFFFFF;font-weight:600">Get a quote</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="top" style="padding:48px 0 96px">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px;align-items:flex-start">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E">Websites for local businesses</p>
+<h1 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(40px,5.4vw,68px);line-height:1.02;letter-spacing:-0.03em;text-wrap:balance">Your business, open online all day.</h1>
+<p style="margin:0;font-size:20px;line-height:1.5;color:#3C4A5E;max-width:520px">C&amp;R builds simple, fast websites for small businesses. We handle the design, the writing, the domain and the hosting, so you can get back to work.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:8px">
+<a href="#pricing" style="display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:8px;background:#C8381D;color:#FFFFFF;font-weight:600;font-size:16px;text-decoration:none">See pricing</a>
+<a href="#contact" style="display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:8px;border:1.5px solid #0F1B2D;color:#0F1B2D;font-weight:600;font-size:16px;text-decoration:none">Book a free call</a>
+</div>
+<p style="margin:0;font-size:15px;color:#3C4A5E">Fixed price. You own your site and your domain.</p>
+</div>
+
+<!-- hero visual: a small business site in a browser window -->
+<div style="flex:1 1 420px;min-width:0">
+<div style="background:#FFFFFF;border:1px solid #D3DAE3;border-radius:14px;overflow:hidden;box-shadow:0 28px 48px -28px rgba(15,27,45,.38)">
+<div style="display:flex;align-items:center;gap:8px;padding:12px 14px;background:#E8ECF1;border-bottom:1px solid #D3DAE3">
+<span style="width:10px;height:10px;border-radius:50%;background:#B8C2D0"></span>
+<span style="width:10px;height:10px;border-radius:50%;background:#B8C2D0"></span>
+<span style="width:10px;height:10px;border-radius:50%;background:#B8C2D0"></span>
+<span style="flex:1;margin-left:10px;padding:5px 12px;border-radius:6px;background:#FFFFFF;font-size:12px;color:#3C4A5E">harborstreetbakery.com</span>
+</div>
+<div style="height:30px;background:repeating-linear-gradient(90deg,#C8381D 0 32px,#FFFFFF 32px 64px)"></div>
+<div style="padding:20px 24px 28px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between">
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:18px">Harbor Street Bakery</span>
+<span style="display:flex;gap:16px;font-size:13px;color:#3C4A5E"><span>Menu</span><span>Visit</span><span>Order</span></span>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:32px;line-height:1.08;letter-spacing:-0.02em;max-width:340px">Fresh bread, out of the oven by 7am.</span>
+<span style="display:inline-block;padding:10px 18px;border-radius:8px;background:#C8381D;color:#FFFFFF;font-size:14px;font-weight:600">Order for pickup</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<div style="flex:1 1 120px;min-width:0;padding:14px;border-radius:10px;background:#F7E6C4;display:flex;flex-direction:column;gap:2px"><span style="font-size:14px;font-weight:600">Sourdough loaf</span><span style="font-size:13px;color:#3C4A5E">Baked daily</span></div>
+<div style="flex:1 1 120px;min-width:0;padding:14px;border-radius:10px;background:#DCE7F5;display:flex;flex-direction:column;gap:2px"><span style="font-size:14px;font-weight:600">Open today</span><span style="font-size:13px;color:#3C4A5E">7:00 am to 3:00 pm</span></div>
+</div>
+</div>
+</div>
+<p style="margin:12px 4px 0;font-size:13px;color:#4A586B">Example site, shown for illustration.</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section style="padding:88px 0;background:#FFFFFF;border-top:1px solid #D8DEE6;border-bottom:1px solid #D8DEE6">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E">What you get</p>
+<h2 style="margin:0;max-width:720px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">Everything a small business needs to get found</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px 32px">
+<div style="border-top:2px solid #0F1B2D;padding-top:20px;display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8381D" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M9 9v11"></path></svg>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Design</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">A clean layout built for phones first, around what your customers come for: hours, prices, a phone number and a way to book.</p>
+</div>
+<div style="border-top:2px solid #0F1B2D;padding-top:20px;display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8381D" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"></path><path d="M14 6l3 3"></path></svg>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Writing</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">We write the page copy with you after a short interview, so the site sounds like your business and not like a template.</p>
+</div>
+<div style="border-top:2px solid #0F1B2D;padding-top:20px;display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8381D" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Domain, hosting and email</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">We register your domain, set up secure hosting and connect a business email address that matches your web address.</p>
+</div>
+<div style="border-top:2px solid #0F1B2D;padding-top:20px;display:flex;flex-direction:column;gap:12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8381D" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Care plan</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">An optional monthly plan covers backups, updates and small edits, so a new price or holiday hours takes one message.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EXAMPLES -->
+<section id="work" style="padding:88px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E">Examples</p>
+<h2 style="margin:0;max-width:720px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">Sites built around how each business works</h2>
+<p style="margin:0;font-size:16px;color:#3C4A5E;max-width:620px">These are example layouts with made-up business names. Swap in your own projects as you finish them.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+
+<div style="background:#FFFFFF;border:1px solid #D8DEE6;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:20px;min-width:0">
+<div style="height:220px;border-radius:8px;background:#F7E6C4;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:14px">Harbor Street Bakery</span><span style="display:flex;gap:6px"><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span></span></div>
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-0.02em;max-width:240px">Fresh bread, every morning</span>
+<span style="align-self:flex-start;padding:7px 14px;border-radius:999px;background:#C8381D;color:#FFFFFF;font-size:13px;font-weight:600">Order ahead</span>
+<div style="display:flex;gap:8px;margin-top:auto"><span style="flex:1;height:46px;border-radius:6px;background:rgba(200,56,29,.28)"></span><span style="flex:1;height:46px;border-radius:6px;background:rgba(15,27,45,.16)"></span><span style="flex:1;height:46px;border-radius:6px;background:rgba(200,56,29,.18)"></span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;padding:0 4px 4px">
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Bakery and café</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Menu, opening hours, a map and pickup ordering in one place.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:4px"><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Online ordering</span><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Menu page</span><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Map and hours</span></div>
+</div>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #D8DEE6;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:20px;min-width:0">
+<div style="height:220px;border-radius:8px;background:#DCE7F5;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:14px">Clearwater Plumbing</span><span style="display:flex;gap:6px"><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span></span></div>
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-0.02em;max-width:250px">Burst pipe? We pick up the phone.</span>
+<span style="align-self:flex-start;padding:7px 14px;border-radius:999px;background:#0F1B2D;color:#FFFFFF;font-size:13px;font-weight:600">Call now</span>
+<div style="display:flex;gap:8px;margin-top:auto"><span style="flex:1;height:46px;border-radius:6px;background:rgba(15,27,45,.16)"></span><span style="flex:1;height:46px;border-radius:6px;background:rgba(27,111,235,.25)"></span><span style="flex:1;height:46px;border-radius:6px;background:rgba(15,27,45,.1)"></span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;padding:0 4px 4px">
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Trades and repairs</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">A large phone number, the areas you cover and a quote request form.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:4px"><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Tap to call</span><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Service areas</span><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Quote form</span></div>
+</div>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #D8DEE6;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:20px;min-width:0">
+<div style="height:220px;border-radius:8px;background:#D6EEEA;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:14px">Bright Smile Dental</span><span style="display:flex;gap:6px"><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span><span style="width:22px;height:4px;border-radius:2px;background:#0F1B2D"></span></span></div>
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-0.02em;max-width:250px">Gentle care for the whole family</span>
+<span style="align-self:flex-start;padding:7px 14px;border-radius:999px;background:#0B6E6E;color:#FFFFFF;font-size:13px;font-weight:600">Book a visit</span>
+<div style="display:flex;gap:8px;margin-top:auto"><span style="flex:1;height:46px;border-radius:6px;background:rgba(11,110,110,.25)"></span><span style="flex:1;height:46px;border-radius:6px;background:rgba(15,27,45,.14)"></span><span style="flex:1;height:46px;border-radius:6px;background:rgba(11,110,110,.16)"></span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;padding:0 4px 4px">
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Health and beauty</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Services, team, prices and an online booking form.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:4px"><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Online booking</span><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Price list</span><span style="font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:#E6EBF1;color:#2B3A4F">Team page</span></div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="padding:88px 0;background:#FFFFFF;border-top:1px solid #D8DEE6;border-bottom:1px solid #D8DEE6">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E">Pricing</p>
+<h2 style="margin:0;max-width:720px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">Pick a package. The price is fixed before we start.</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:stretch">
+
+<div style="background:#F2F4F7;border:1px solid #D8DEE6;border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:24px;min-width:0">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:26px;line-height:1.1">Starter</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">A clear online presence for a business that needs to be found.</p>
+</div>
+<p style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:30px;letter-spacing:-0.01em">[YOUR PRICE]</p>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:16px">
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Up to 3 pages</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Design that works on phones</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Contact form, map and opening hours</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Domain and hosting set up</span></li>
+</ul>
+<a href="#contact" style="margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;border:1.5px solid #0F1B2D;color:#0F1B2D;font-weight:600;font-size:16px;text-decoration:none">Ask about Starter</a>
+</div>
+
+<div style="background:#0F1B2D;color:#FFFFFF;border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:24px;min-width:0">
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px"><h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:26px;line-height:1.1">Business</h3><span style="font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#C8381D;color:#FFFFFF">Recommended</span></div>
+<p style="margin:0;font-size:16px;color:#C3CCD9">For businesses that take bookings or enquiries online.</p>
+</div>
+<p style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:30px;letter-spacing:-0.01em">[YOUR PRICE]</p>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:16px">
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FD3C9" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Up to 8 pages</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FD3C9" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Booking or quote request forms</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FD3C9" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Photo gallery and price list</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FD3C9" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Page copy written with you</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FD3C9" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Google Business Profile linked</span></li>
+</ul>
+<a href="#contact" style="margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;background:#C8381D;color:#FFFFFF;font-weight:600;font-size:16px;text-decoration:none">Ask about Business</a>
+</div>
+
+<div style="background:#F2F4F7;border:1px solid #D8DEE6;border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:24px;min-width:0">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:26px;line-height:1.1">Online shop</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">For businesses that want to sell products on their own site.</p>
+</div>
+<p style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:30px;letter-spacing:-0.01em">[YOUR PRICE]</p>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:16px">
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Everything in Business</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Product pages with photos</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Secure checkout and card payments</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Shipping and tax settings</span></li>
+<li style="display:flex;gap:10px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Order confirmation emails</span></li>
+</ul>
+<a href="#contact" style="margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;border:1.5px solid #0F1B2D;color:#0F1B2D;font-weight:600;font-size:16px;text-decoration:none">Ask about Online shop</a>
+</div>
+
+</div>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Optional care plan for backups, updates and small edits: [YOUR PRICE] per month.</p>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="padding:88px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E">How it works</p>
+<h2 style="margin:0;max-width:720px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">From first call to launch in four steps</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px 32px">
+<div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:56px;line-height:1;color:#C8381D">1</span>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Free call</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Tell us about your business, your customers and what you want the site to do. We quote a fixed price.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:56px;line-height:1;color:#C8381D">2</span>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">First draft</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">We send a working draft with your words, your logo and your photos in place.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:56px;line-height:1;color:#C8381D">3</span>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Changes</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Send us what to change. We update the draft until it feels right to you.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+<span style="font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:56px;line-height:1;color:#C8381D">4</span>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:22px;line-height:1.2">Launch</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">We connect your domain, switch the site on and show you how to ask for edits.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding:88px 0;background:#FFFFFF;border-top:1px solid #D8DEE6;border-bottom:1px solid #D8DEE6">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B6E6E">Questions</p>
+<h2 style="margin:0;max-width:720px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">What owners ask before they start</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 56px">
+<div style="border-top:1px solid #D8DEE6;padding:24px 0;display:flex;flex-direction:column;gap:8px;min-width:0">
+<h3 style="margin:0;font-size:18px;line-height:1.3">Do I own my website?</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Yes. Your domain is registered in your name, and you can ask for a copy of your site files if you ever want to move.</p>
+</div>
+<div style="border-top:1px solid #D8DEE6;padding:24px 0;display:flex;flex-direction:column;gap:8px;min-width:0">
+<h3 style="margin:0;font-size:18px;line-height:1.3">How long does it take?</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">It depends on the size of the site and how quickly you can send photos and approvals. We give you a launch date after the first call.</p>
+</div>
+<div style="border-top:1px solid #D8DEE6;padding:24px 0;display:flex;flex-direction:column;gap:8px;min-width:0">
+<h3 style="margin:0;font-size:18px;line-height:1.3">What do I need to send you?</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Your logo if you have one, a few photos, and your opening hours, services and prices. We help with the rest.</p>
+</div>
+<div style="border-top:1px solid #D8DEE6;padding:24px 0;display:flex;flex-direction:column;gap:8px;min-width:0">
+<h3 style="margin:0;font-size:18px;line-height:1.3">Can I edit the site myself?</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Yes, if you want to. We can set up a simple editor, or you can send changes to us and we make them.</p>
+</div>
+<div style="border-top:1px solid #D8DEE6;padding:24px 0;display:flex;flex-direction:column;gap:8px;min-width:0">
+<h3 style="margin:0;font-size:18px;line-height:1.3">What does it cost after launch?</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">Your domain and hosting renew each year. The care plan is optional and billed monthly.</p>
+</div>
+<div style="border-top:1px solid #D8DEE6;padding:24px 0;display:flex;flex-direction:column;gap:8px;min-width:0">
+<h3 style="margin:0;font-size:18px;line-height:1.3">Will customers find me on Google?</h3>
+<p style="margin:0;font-size:16px;color:#3C4A5E">We set up the basics: page titles, descriptions, a sitemap and your Google Business Profile. No one can promise a ranking.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding:88px 0;background:#0F1B2D;color:#FFFFFF">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">Tell us about your business</h2>
+<p style="margin:0;font-size:18px;color:#C3CCD9;max-width:440px">Send a few details and we will reply by email with a time for a free call and a fixed quote.</p>
+<div style="display:flex;flex-direction:column;gap:4px;font-size:16px;padding-top:8px">
+<span style="color:#C3CCD9">Email</span>
+<span style="font-weight:600">[YOUR EMAIL]</span>
+<span style="color:#C3CCD9;padding-top:12px">Phone</span>
+<span style="font-weight:600">[YOUR PHONE]</span>
+</div>
+</div>
+<form style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:20px" aria-label="Request a quote">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px">
+<div style="display:flex;flex-direction:column;gap:8px"><label for="f-name" style="font-size:14px;font-weight:500;color:#DCE3EC">Your name</label><input id="f-name" type="text" style="width:100%;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid #8793A6;background:#FFFFFF;color:#0F1B2D;font-family:Inter,system-ui,sans-serif;font-size:16px"></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="f-email" style="font-size:14px;font-weight:500;color:#DCE3EC">Email</label><input id="f-email" type="email" style="width:100%;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid #8793A6;background:#FFFFFF;color:#0F1B2D;font-family:Inter,system-ui,sans-serif;font-size:16px"></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="f-type" style="font-size:14px;font-weight:500;color:#DCE3EC">Type of business</label><select id="f-type" style="width:100%;min-height:48px;padding:0 14px;border-radius:8px;border:1px solid #8793A6;background:#FFFFFF;color:#0F1B2D;font-family:Inter,system-ui,sans-serif;font-size:16px"><option>Restaurant or café</option><option>Trades and repairs</option><option>Health and beauty</option><option>Shop</option><option>Something else</option></select></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="f-need" style="font-size:14px;font-weight:500;color:#DCE3EC">What do you need the site to do?</label><textarea id="f-need" rows="4" style="width:100%;padding:12px 14px;border-radius:8px;border:1px solid #8793A6;background:#FFFFFF;color:#0F1B2D;font-family:Inter,system-ui,sans-serif;font-size:16px;resize:vertical"></textarea></div>
+<button type="button" style="align-self:flex-start;min-height:52px;padding:0 32px;border-radius:8px;border:0;background:#C8381D;color:#FFFFFF;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:16px;cursor:pointer">Send request</button>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding:32px 0;background:#0F1B2D;color:#C3CCD9;border-top:1px solid #2A3A52">
+<div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;font-size:14px">
+<span>© 2026 C&amp;R</span>
+<span style="display:flex;flex-wrap:wrap;gap:8px 24px"><a href="#work" style="text-decoration:none">Examples</a><a href="#pricing" style="text-decoration:none">Pricing</a><a href="#faq" style="text-decoration:none">Questions</a></span>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":4900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
